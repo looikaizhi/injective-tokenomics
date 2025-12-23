@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --color-inj-bg: #F8F9FF; 
+    --color-inj-primary: #5244E1; /* 更接近截图中的深紫色/蓝色 */
+    --color-inj-card: #FFFFFF;
+    --color-inj-text-main: #060607;
+    --color-inj-text-muted: #585962;
+
+    --font-sans: "Inter", "PingFang SC", sans-serif;
+
+    /* 自定义投影，模拟图中的悬浮感 */
+    --shadow-inj-card: 0 10px 30px -10px rgba(82, 68, 225, 0.1);
+  }
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+}
+
+body {
+  background: radial-gradient(circle at top right, #EEF0FF, #F8F9FF);
+  color: var(--color-inj-text-main);
+}

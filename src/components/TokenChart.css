@@ -1,0 +1,59 @@
+.token-chart {
+  padding: 72px 0;
+  background: linear-gradient(135deg, rgba(0, 242, 255, 0.05), rgba(123, 63, 228, 0.05));
+}
+
+.token-chart__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.token-chart__layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+@media (min-width: 768px) {
+  .token-chart__layout {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.token-chart__content {
+  width: 100%;
+  max-width: 460px;
+}
+
+.token-chart__title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #111111;
+}
+
+.token-chart__text {
+  color: #374151;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.token-chart__chart {
+  width: 100%;
+  max-width: 560px;
+  height: 450px;
+}
+
+.token-chart__label-name {
+  fill: #374151;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.token-chart__label-value {
+  fill: #9CA3AF;
+  font-size: 11px;
+}
